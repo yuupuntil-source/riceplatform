@@ -1,285 +1,115 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Rice Platform — open-source AI, operating systems, programming languages, cloud, and developer tools." />
-  <meta name="theme-color" content="#0a3b8f" />
-  <title>Rice Platform</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>網站建置中 | Under Development</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 540px;
+      width: 100%;
+      text-align: center;
+      background-color: #1e293b;
+      padding: 48px 32px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      border: 1px solid #334155;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      margin-bottom: 20px;
+      letter-spacing: 0.05em;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      color: #94a3b8;
+      line-height: 1.6;
+      margin-bottom: 32px;
+      font-size: 1rem;
+    }
+
+    .progress-wrapper {
+      background-color: #0f172a;
+      border-radius: 9999px;
+      height: 10px;
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .progress-bar {
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      height: 100%;
+      width: 65%; /* 可依實際開發進度調整百分比 */
+      border-radius: 9999px;
+    }
+
+    .progress-text {
+      font-size: 0.85rem;
+      color: #64748b;
+      margin-bottom: 32px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 28px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: #7dd3fc;
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Rice Platform home">
-      <span class="brand-name">Rice</span>
-      <span class="brand-subtitle">Powered by<br>Rice Foundation</span>
-    </a>
 
-    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-
-    <nav class="main-nav" aria-label="Primary navigation">
-      <a class="active" href="#home">Home</a>
-      <a href="#products">Products</a>
-      <a href="#download">Download</a>
-      <a href="#docs">Documentation</a>
-      <a href="#community">Community</a>
-      <a href="#support">Support Us</a>
-      <a href="#news">News</a>
-    </nav>
-
-    <div class="header-actions">
-      <button id="themeButton" class="icon-button" type="button" aria-label="Toggle dark mode">◐</button>
-      <a class="button button-outline button-small" href="#login">Login</a>
-      <a class="button button-primary button-small" href="#download">Download</a>
+  <main class="container">
+    <span class="badge">UNDER DEVELOPMENT</span>
+    <h1>網站正在開發中</h1>
+    <p>我們正在努力打造全新的網站體驗與功能，敬請期待。如有任何問題或合作需求，歡迎隨時與我們聯繫。</p>
+    
+    <div class="progress-wrapper">
+      <div class="progress-bar"></div>
     </div>
-  </header>
+    <div class="progress-text">目前開發進度：65%</div>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="stars"></div>
-      <div class="earth-glow"></div>
-      <div class="hero-content">
-        <p class="eyebrow">OPEN SOURCE • BUILT FOR EVERYONE</p>
-        <h1>Rice Platform</h1>
-        <h2>Open Platform for <span>Everyone</span></h2>
-        <p class="hero-copy">
-          Building the future with open source.<br>
-          AI • OS • Programming • Cloud • Database
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary button-large" href="#download">↓ Download Now</a>
-          <a class="button button-ghost button-large" href="#products">✦ Get Started</a>
-        </div>
-      </div>
-
-      <aside class="mission-card">
-        <h3>Our Mission</h3>
-        <p>
-          Rice Foundation is an independent non-profit initiative dedicated to
-          creating open-source technologies that empower developers,
-          organizations, and individuals worldwide.
-        </p>
-        <a href="#about">Learn more about us →</a>
-      </aside>
-    </section>
-
-    <section id="products" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">ONE ECOSYSTEM</p>
-        <h2>Our Products</h2>
-      </div>
-
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-icon purple">IP</div>
-          <h3>Rice IP for IC's</h3>
-          <p>platform for people who need IP has made for IC</p>
-          <a href="/ip">Learn more →</a>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon blue">CToPy</div>
-          <h3>Rice CToPy</h3>
-          <p>A translator desgin for c and python d</p>
-          <a href="/ctopy">Learn more →</a>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon green">&lt;/&gt;</div>
-          <h3>Rice Language</h3>
-          <p>Easy to learn, powerful, and open programming language.</p>
-          <a href="/language">Learn more →</a>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon orange">☁</div>
-          <h3>Rice Drive</h3>
-          <p>Secure cloud storage and file collaboration platform.</p>
-          <a href="/drive">Learn more →</a>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon cyan">DB</div>
-          <h3>RiceDB</h3>
-          <p>High-performance embedded and cloud database.</p>
-          <a href="/db">Learn more →</a>
-        </article>
-
-        <article class="product-card">
-          <div class="product-icon blue">☁</div>
-          <h3>Rice Cloud</h3>
-          <p>Cloud infrastructure for applications and services.</p>
-          <a href="/cloud">Learn more →</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section lower-grid">
-      <article id="download" class="panel">
-        <div class="panel-title">
-          <span>⇩</span>
-          <div>
-            <h2>Download</h2>
-            <p>Get Rice Platform for your system.</p>
-          </div>
-        </div>
-
-        <div class="download-list">
-          <a href="/download"><span>⊞ Windows</span><strong>64-bit / 32-bit</strong></a>
-          <a href="/download"><span>♙ Linux</span><strong>Debian / Ubuntu / Others</strong></a>
-          <a href="/download"><span>&lt;&gt; Source Code</span><strong>GitHub Repository</strong></a>
-        </div>
-
-        <a class="panel-link" href="/download">View all downloads →</a>
-      </article>
-
-      <article id="news" class="panel">
-        <div class="panel-title">
-          <span>▣</span>
-          <div>
-            <h2>Latest News</h2>
-            <p>Updates from the Rice ecosystem.</p>
-          </div>
-        </div>
-
-        <div class="news-list">
-          <a href="/news">
-            <span class="news-thumb">V1</span>
-            <span><strong>Rice Platform V1.0 Released</strong><small>The first stable release is here.</small></span>
-            <time>2026-07-23</time>
-          </a>
-          <a href="/news">
-            <span class="news-thumb">▣</span>
-            <span><strong>Rice png for creaters coming soon</strong><small>Join the alpha and shape the future.</small></span>
-            <time>2026-8-15</time>
-          </a>
-          <a href="/news">
-            <span class="news-thumb">DB</span>
-            <span><strong>RiceDB V2.0 Released</strong><small>New features and improvements.</small></span>
-            <time>2026-07-30</time>
-          </a>
-          <a href="/news">
-            <span class="news-thumb">CTP</span>
-            <span><strong>RiceCToPy coming soon</strong><small>preview might available at 2026/8.</small></span>
-            <time>2026-07-30</time>
-          </a>
-        </div>
-
-        <a class="panel-link" href="/news">View all news →</a>
-      </article>
-
-      <article id="support" class="panel support-panel">
-        <div class="panel-title">
-          <span>♥</span>
-          <div>
-            <h2>Support Rice Foundation</h2>
-            <p>Your support helps us build open source for everyone.</p>
-          </div>
-        </div>
-
-        <form id="donationForm" class="donation-form">
-          <div class="donation-row">
-            <label>
-              <span class="sr-only">Amount</span>
-              <input id="amount" type="number" min="1" step="1" value="10" />
-            </label>
-            <label>
-              <span class="sr-only">Currency</span>
-              <select id="currency">
-                <option>USD</option>
-                <option>TWD</option>
-                <option>EUR</option>
-                <option>JPY</option>
-              </select>
-            </label>
-          </div>
-
-          <button class="donate paypal" type="submit">Donate with PayPal</button>
-          <button class="donate card" type="button">▣ Donate with Card</button>
-
-          <div class="wallet-row">
-            <button type="button"> Pay</button>
-            <button type="button">G Pay</button>
-          </div>
-        </form>
-
-        <p id="donationMessage" class="donation-message" aria-live="polite"></p>
-        <a class="panel-link" href="/support">Other donation methods →</a>
-      </article>
-    </section>
-
-    <section id="docs" class="section cta-section">
-      <div>
-        <p class="eyebrow">START BUILDING</p>
-        <h2>Documentation for every Rice product</h2>
-        <p>Installation guides, API references, tutorials, CLI documentation, and development roadmaps.</p>
-      </div>
-      <a class="button button-primary button-large" href="/docs">Open Documentation</a>
-    </section>
-
-    <section id="community" class="section community-section">
-      <div class="section-heading">
-        <p class="eyebrow">BUILD TOGETHER</p>
-        <h2>Join the Rice Community</h2>
-      </div>
-      <div class="community-grid">
-        <a href="#">GitHub</a>
-        <a href="#">Forum</a>
-        <a href="#">Discord</a>
-        <a href="#">Contributors</a>
-      </div>
-    </section>
+    <a href="mailto:riceorg2@gmail.com" class="contact-btn">聯絡我們</a>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-brand">
-      <strong>Rice</strong>
-      <span>Powered by Rice Foundation</span>
-      <small>© 2026 Rice Foundation. All rights reserved.</small>
-    </div>
-
-    <div class="footer-column">
-      <h3>Products</h3>
-      <a href="/ai">Rice AI</a>
-      <a href="/os">RiceOS</a>
-      <a href="/language">Rice Language</a>
-      <a href="/drive">Rice Drive</a>
-      <a href="/db">RiceDB</a>
-    </div>
-
-    <div class="footer-column">
-      <h3>Resources</h3>
-      <a href="/docs">Documentation</a>
-      <a href="#">Tutorials</a>
-      <a href="#">API Reference</a>
-      <a href="/news">Blog</a>
-    </div>
-
-    <div class="footer-column">
-      <h3>Foundation</h3>
-      <a href="/about">About Us</a>
-      <a href="#">Our Mission</a>
-      <a href="#">Privacy Policy</a>
-      <a href="#">Terms of Service</a>
-    </div>
-
-    <div class="footer-column">
-      <h3>Follow Us</h3>
-      <div class="socials">
-        <a href="#" aria-label="GitHub">GH</a>
-        <a href="#" aria-label="Discord">DC</a>
-        <a href="#" aria-label="YouTube">YT</a>
-      </div>
-      <select aria-label="Language">
-        <option>English</option>
-        <option>繁體中文</option>
-      </select>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
